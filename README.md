@@ -21,7 +21,6 @@ Laravel is a web application framework with expressive, elegant syntax. We belie
 
 Laravel is accessible, powerful, and provides tools required for large, robust applications.
 
-```markdown
 # MyLaundry API (Backend)
 
 RESTful API Backend untuk aplikasi mobile **MyLaundry**, dibangun menggunakan **PHP Laravel 11+**, **PostgreSQL**, **Laravel Sanctum**, dan **Laravel Queues** (untuk pengiriman *push notification* asinkron melalui **Expo Push Service API**).
